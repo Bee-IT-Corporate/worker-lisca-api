@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "worker-lisca-api",
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "worker-lisca-db",
+			"database_id": "f1224998-eb0e-49c4-8797-f96c0bae6404"
+		}
+	]
+}
